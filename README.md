@@ -4,7 +4,7 @@ A learning web app with short lessons, quizzes, practice and mastery tracking, f
 
 ![Lesson screen, desktop](assets/lesson-desktop-1280.jpg)
 
-Live at [tutor.artfulmovementgroup.com](https://tutor.artfulmovementgroup.com).
+Live at [learnforeveryone.com](https://learnforeveryone.com).
 The source code is private. This repo shows what it does and how it works.
 
 ## The problem
