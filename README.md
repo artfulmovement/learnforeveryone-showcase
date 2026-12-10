@@ -49,16 +49,16 @@ Python 3.12, FastAPI, SQLite, React 19, TypeScript, Vite, Tailwind, PWA, Vitest,
 
 ## Scale
 
-Counted on 2026-12-03.
+Counted on 2026-12-10.
 
 | | |
 | --- | --- |
-| Courses | 37, grades 2 to 7 in math, English and writing, plus adult tracks |
-| Lessons | 346 chapters |
-| Questions | about 5,200 quiz, exam and bank items |
-| Tests | 1,118 pytest and 187 Vitest tests |
-| Code | about 49,000 Python and 14,500 TypeScript lines |
-| Commits | 358 since 2026-09-07 |
+| Courses | 183: children's Explore and How Things Work courses, graded English, math and writing for grades 2 to 7, and for adults a free Quick course plus a paid Deep Dive on each topic across history, finance, science, technology, art and geography |
+| Lessons | 1,796 chapters |
+| Questions | about 31,500 quiz, exam and bank items |
+| Tests | 1,352 pytest and 283 Vitest tests |
+| Code | about 52,700 Python and 17,600 TypeScript lines |
+| Commits | 552 since 2026-09-07 |
 
 ## What was hard
 
