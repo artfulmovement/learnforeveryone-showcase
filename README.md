@@ -1,4 +1,4 @@
-# Tutor
+# Learn For Everyone
 
 A learning web app with short lessons, quizzes, practice and mastery tracking, for kids and adults.
 
