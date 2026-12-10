@@ -2,7 +2,7 @@
 
 A learning web app with short lessons, quizzes, practice and mastery tracking, for kids and adults.
 
-![Lesson screen, desktop](assets/lesson-desktop-1280.jpg)
+![Level C math: telling time on a clock card](assets/clock-card-1440.jpg)
 
 Live at [learnforeveryone.com](https://learnforeveryone.com).
 The source code is private. This repo shows what it does and how it works.
@@ -34,6 +34,10 @@ flowchart LR
 ```
 
 ## Screens
+
+Lesson screen, read mode, desktop:
+
+![Lesson screen, desktop](assets/lesson-desktop-1280.jpg)
 
 Practice question, desktop:
 
