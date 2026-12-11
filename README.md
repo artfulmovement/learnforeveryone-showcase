@@ -2,10 +2,11 @@
 
 A learning web app with short lessons, quizzes, practice and mastery tracking, for kids and adults.
 
-![Level C math: telling time on a clock card](assets/clock-card-1440.jpg)
+![Level C math: telling time on a clock card](assets/clock-card-1600.jpg)
 
 Live at [learnforeveryone.com](https://learnforeveryone.com).
 The source code is private. This repo shows what it does and how it works.
+Screens are the production build with a test learner.
 
 ## The problem
 
@@ -35,17 +36,13 @@ flowchart LR
 
 ## Screens
 
-Lesson screen, read mode, desktop:
-
-![Lesson screen, desktop](assets/lesson-desktop-1280.jpg)
-
 Practice question, desktop:
 
 ![Practice question, desktop](assets/practice-desktop-1280.jpg)
 
 Lesson and practice at phone width:
 
-<img src="assets/lesson-mobile-390.jpg" alt="Lesson screen, phone" width="300"> <img src="assets/practice-mobile-390.jpg" alt="Practice screen, phone" width="300">
+<img src="assets/lesson-mobile-390.jpg" alt="Clock card, phone" width="300"> <img src="assets/practice-mobile-390.jpg" alt="Practice screen, phone" width="300">
 
 ## Stack
 
